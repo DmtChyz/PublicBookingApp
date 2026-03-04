@@ -15,6 +15,7 @@ namespace API.Controllers
     [ApiController]
     [Route("api/[controller]")]
     [Authorize(Roles = "admin")]
+    //
     public class AdminController : ControllerBase
     {
         private readonly ISender _sender;
