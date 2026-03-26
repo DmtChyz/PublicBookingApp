@@ -1,7 +1,7 @@
 # BookingApp - Full-Stack Event Booking Platform
 
 **A complete, production-grade, full-stack application featuring a .NET 8 backend API built on Clean Architecture, and a responsive React frontend.**
-
+**No more deployed from 3/26/2026**
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge&logo=vercel)](https://vite-project-nine-iota.vercel.app)
 [![Backend API](https://img.shields.io/badge/Backend-API-blue?style=for-the-badge&logo=azure-pipelines)](https://api20260106040424-cefehuf4hfgrgybr.germanywestcentral-01.azurewebsites.net/swagger)
 
